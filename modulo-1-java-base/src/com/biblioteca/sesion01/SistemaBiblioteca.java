@@ -1,4 +1,5 @@
 package com.biblioteca.sesion01;
+
 public class SistemaBiblioteca {
 
     public static void main(String[] args) {
@@ -9,7 +10,7 @@ public class SistemaBiblioteca {
         double precioAlquiler = 3.50;
         boolean estaDisponible = true;
         char clasificacion = 'A'; // 'A' para Todo Público
-        
+
         // Reto práctico: variables adicionales
         int numeroPaginas = 880;
         String codigoISBN = "978-8401337208";

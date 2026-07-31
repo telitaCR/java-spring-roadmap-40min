@@ -6,12 +6,12 @@ public class CalculoPrecio {
         // Datos del libro y del préstamo
         String tituloLibro = "El Nombre del Viento";
         double precioBaseAlquiler = 10.00; // Tarifa estándar
-        
+
         // Opciones de tipoUsuario: "ESTUDIANTE", "ADULTO_MAYOR", "REGULAR"
-        String tipoUsuario = "ESTUDIANTE"; 
+        String tipoUsuario = "ESTUDIANTE";
         int diasRetraso = 2; // Días de retraso en la devolución
         boolean esFinDeSemana = true;
-        
+
         double porcentajeDescuento = 0.0;
 
         // 1. Evaluación de descuentos según el tipo de usuario (if / else if / else)
@@ -20,7 +20,7 @@ public class CalculoPrecio {
         } else if (tipoUsuario.equalsIgnoreCase("ADULTO_MAYOR")) {
             porcentajeDescuento = 0.50; // 50% descuento
         } else if (tipoUsuario.equalsIgnoreCase("REGULAR")) {
-            porcentajeDescuento = 0.0;  // Sin descuento
+            porcentajeDescuento = 0.0; // Sin descuento
         } else {
             System.out.println("Categoría no identificada. Se aplica tarifa estándar.");
         }
